@@ -124,3 +124,11 @@ Hi! I'm **Sahil Kumar**, a Computer Science Engineering student passionate about
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=100&section=footer"/>
 
 </div>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/sk-sahil-kumar/sk-sahil-kumar/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/sk-sahil-kumar/sk-sahil-kumar/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution Snake"
+    src="https://raw.githubusercontent.com/sk-sahil-kumar/sk-sahil-kumar/output/github-contribution-grid-snake.svg">
+</picture>
